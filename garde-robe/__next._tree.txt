@@ -1,0 +1,5 @@
+:HL["/smartmirror-ai-demo/_next/static/chunks/0rfmltp2spxs9.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"garde-robe","h":96,"c":"$Q2"}]]
+0:{"b":"XvZ9G9Zrv9b9SayjlIlgH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
