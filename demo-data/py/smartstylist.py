@@ -382,6 +382,19 @@ _CITE = re.compile(r'\s*\[(\d+(?:\s*,\s*\d+)*)\]')
 _LEAD = re.compile(r'^(\s*(?:[-*•]|\d+[.)])\s+)')
 
 
+# English -> Hebrew: words the translation model gets wrong in clothing answers (« bust » became « to burst »,
+# « viscose » « tyre », « linen » a transliteration). Before: a clearer English word; after: the right Hebrew word.
+EN_BEFORE_HE = [(r'\bbusts?\b', 'chest'), (r'\bBusts?\b', 'Chest'), (r'\bmensurations\b', 'measurements')]
+HE_AFTER = [('לפרוץ', 'לחזה'), ('צמיג', 'ויסקוזה'), ('לליין', 'לפשתן'), ('ללין', 'לפשתן'), ('הלין', 'הפשתן'),
+            (' לין ', ' פשתן '), ('ואלור', 'קטיפה')]
+
+
+def fix_he(text):
+    for a, b in HE_AFTER:
+        text = re.sub(r'(?<![\u0590-\u05FF])' + re.escape(a.strip()) + r'(?![\u0590-\u05FF])', b.strip(), text)
+    return text
+
+
 def translate_cited(answer, translate_fn):
     """Translate an answer sentence by sentence, keeping list markers and the [n] citations (put back at the end
     of their sentence) so the sources stay checkable. translate_fn(list of str) -> list of str."""
@@ -396,7 +409,10 @@ def translate_cited(answer, translate_fn):
             if text:
                 pieces.append((li, lead, text, cites))
                 lead = ''
-    out = translate_fn([p[2] for p in pieces]) if pieces else []
+    src = [p[2] for p in pieces]
+    for a, b in EN_BEFORE_HE:
+        src = [re.sub(a, b, x) for x in src]
+    out = [fix_he(x) for x in translate_fn(src)] if pieces else []
     new = [[] for _ in lines]
     for (li, lead, _, cites), tr in zip(pieces, out):
         tr = tr.strip()
