@@ -1,5 +1,5 @@
-:HL["/smartmirror-ai-demo/_next/static/chunks/33lricfoce03u.css","style"]
+:HL["/smartmirror-ai-demo/_next/static/chunks/0snktjc-6qit3.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"admin","h":96,"c":"$Q2"}]]
-0:{"b":"6076v4sUAMSKBDQ2nFm9D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8eVFgVma3HBkf3Ydjx3FI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

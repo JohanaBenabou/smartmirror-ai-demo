@@ -1,0 +1,3686 @@
+[
+ {
+  "id": "blazer_01",
+  "file": "blazer_01.png",
+  "category": "blazer",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Blazer en lin ivoire",
+  "caption": "A woman is wearing a tailored ivory linen three-piece suit with a classic blazer featuring notched lapels and front pockets, a vest, and flared pants.",
+  "source": "test_00_005_00158",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a tailored ivory linen three-piece suit with a classic blazer featuring notched lapels and front pockets, a vest, and flared pants.",
+  "fabric": "lin",
+  "stretch": "none",
+  "fit": "ajustée",
+  "colors": [
+   "ivoire"
+  ],
+  "description": "Blazer tailleur en lin ivoire, revers crantés, un bouton, poches à rabat."
+ },
+ {
+  "id": "blazer_02",
+  "file": "blazer_02.png",
+  "category": "blazer",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Blazer court en laine noir",
+  "caption": "A woman is wearing a black cropped wool blend blazer with long sleeves.",
+  "source": "test_00_005_00049",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black cropped wool blend blazer with long sleeves.",
+  "fabric": "laine",
+  "stretch": "low",
+  "fit": "courte (crop)",
+  "colors": [
+   "noir"
+  ],
+  "description": "Blazer court en mélange de laine, manches longues, épaules structurées."
+ },
+ {
+  "id": "cardigan_01",
+  "file": "cardigan_01.png",
+  "category": "cardigan",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Cardigan rayé à manches courtes",
+  "caption": "A woman is wearing a striped knitted cardigan with short sleeves and gold buttons.",
+  "source": "test_00_013_00035",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a striped knitted cardigan with short sleeves and gold buttons.",
+  "fabric": "maille",
+  "stretch": "medium",
+  "fit": "courte",
+  "colors": [
+   "blanc",
+   "bleu marine"
+  ],
+  "description": "Cardigan en maille rayée bleu marine et blanc, col polo, manches courtes, boutons."
+ },
+ {
+  "id": "cardigan_03",
+  "file": "cardigan_03.png",
+  "category": "cardigan",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Cardigan zippé en maille crème",
+  "caption": "A woman is wearing a cream-colored cotton-blend knit cardigan with blue embroidered PO and LO lettering.",
+  "source": "test_00_008_00141",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a cream-colored cotton-blend knit cardigan with blue embroidered PO and LO lettering.",
+  "fabric": "maille",
+  "stretch": "medium",
+  "fit": "droite",
+  "colors": [
+   "crème",
+   "bleu"
+  ],
+  "description": "Cardigan zippé en maille de coton crème, lettres brodées bleues sur le devant."
+ },
+ {
+  "id": "coat_01",
+  "file": "coat_01.png",
+  "category": "coat",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Parka kaki à capuche fourrée",
+  "caption": "A man is wearing an olive green parka with a fur-trimmed hood, layered over a grey cotton hoodie with a graphic print.",
+  "source": "test_00_005_00120",
+  "gender": "homme",
+  "caption_src": "A man is wearing an olive green parka with a fur-trimmed hood, layered over a grey cotton hoodie with a graphic print.",
+  "fabric": "polyester",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "kaki"
+  ],
+  "description": "Parka kaki, capuche bordée de fausse fourrure, poches à rabat, fermeture boutonnée."
+ },
+ {
+  "id": "coat_02",
+  "file": "coat_02.png",
+  "category": "coat",
+  "family": "upper",
+  "mask_mode": "overall",
+  "name": "Manteau long matelassé ceinturé noir",
+  "caption": "A woman is wearing a black quilted nylon long coat with leather sleeves, a collar, and a belted waist.",
+  "source": "test_00_005_00095",
+  "gender": "femme",
+  "length": "long",
+  "caption_src": "A woman is wearing a black quilted nylon long coat with leather sleeves, a collar, and a belted waist.",
+  "fabric": "nylon",
+  "stretch": "none",
+  "fit": "cintrée (ceinture)",
+  "colors": [
+   "noir"
+  ],
+  "description": "Manteau long matelassé noir, manches en simili-cuir, col chemise, ceinture."
+ },
+ {
+  "id": "coat_03",
+  "file": "coat_03.png",
+  "category": "coat_dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "name": "Robe-manteau en tweed noir",
+  "caption": "A woman is wearing a black tweed coat dress with gold buttons and flap pockets.",
+  "source": "test_00_005_00065",
+  "gender": "femme",
+  "length": "long",
+  "caption_src": "A woman is wearing a black tweed coat dress with gold buttons and flap pockets.",
+  "fabric": "laine",
+  "stretch": "low",
+  "fit": "cintrée",
+  "colors": [
+   "noir",
+   "doré"
+  ],
+  "description": "Robe-manteau en tweed noir, boutons dorés, poches à rabat, bas frangé."
+ },
+ {
+  "id": "hoodie_02",
+  "file": "hoodie_02.png",
+  "category": "hoodie",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Sweat à capuche noir",
+  "caption": "A woman is wearing a black cotton hoodie.",
+  "source": "test_00_003_00043",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black cotton hoodie.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "ample",
+  "colors": [
+   "noir"
+  ],
+  "description": "Sweat à capuche en coton noir, petit logo sur la poitrine."
+ },
+ {
+  "id": "hoodie_03",
+  "file": "hoodie_03.png",
+  "category": "hoodie",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Sweat à capuche vert",
+  "caption": "A man is wearing a green cotton hoodie.",
+  "source": "test_00_004_00045",
+  "gender": "homme",
+  "caption_src": "A man is wearing a green cotton hoodie.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "vert"
+  ],
+  "description": "Sweat à capuche en coton vert vif, écusson brodé blanc, poche kangourou."
+ },
+ {
+  "id": "jeans_01",
+  "file": "jeans_01.png",
+  "category": "jeans",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Jean large bleu clair",
+  "caption": "A woman is wearing a pair of light blue denim wide-leg jeans. The jeans have a button closure and pockets. The material of the jeans is denim. They are paired with white and black sneakers.",
+  "source": "test_00_000_00115",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a pair of light blue denim wide-leg jeans. The jeans have a button closure and pockets. The material of the jeans is denim. They are paired with white and black sneakers.",
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "large",
+  "colors": [
+   "bleu clair"
+  ],
+  "description": "Jean large taille haute en denim bleu clair délavé."
+ },
+ {
+  "id": "jeans_02",
+  "file": "jeans_02.png",
+  "category": "jeans",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Jean droit bleu",
+  "caption": "A woman is wearing blue denim straight-leg jeans.",
+  "source": "test_00_006_00111",
+  "gender": "femme",
+  "caption_src": "A woman is wearing blue denim straight-leg jeans.",
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "bleu"
+  ],
+  "description": "Jean droit en denim bleu moyen, cinq poches."
+ },
+ {
+  "id": "pants_03",
+  "file": "pants_03.png",
+  "category": "pants",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Pantalon à pinces gris anthracite",
+  "caption": "A man is wearing black trousers, made of synthetic fabric. The trousers have a button closure and side pockets.",
+  "source": "test_00_000_00024",
+  "gender": "homme",
+  "caption_src": "A man is wearing black trousers, made of synthetic fabric. The trousers have a button closure and side pockets.",
+  "fabric": "polyester",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "gris anthracite"
+  ],
+  "description": "Pantalon de costume à pinces, gris anthracite, jambe droite."
+ },
+ {
+  "id": "shirt_02",
+  "file": "shirt_02.png",
+  "category": "top",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Polo court en maille crème",
+  "caption": "A woman is wearing a white knit polo shirt with a navy blue trim around the collar and sleeves.",
+  "source": "test_00_003_00009",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a white knit polo shirt with a navy blue trim around the collar and sleeves.",
+  "fabric": "maille",
+  "stretch": "medium",
+  "fit": "courte (crop)",
+  "colors": [
+   "crème",
+   "bleu marine"
+  ],
+  "description": "Polo court en maille crème, liseré bleu marine au col et aux manches."
+ },
+ {
+  "id": "shirt_03",
+  "file": "shirt_03.png",
+  "category": "top",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Polo en coton blanc à liserés",
+  "caption": "A man is wearing an off-white cotton polo shirt with a navy and brown trim on the collar and sleeves, and a laurel wreath logo on the left chest.",
+  "source": "test_00_002_00191",
+  "gender": "homme",
+  "caption_src": "A man is wearing an off-white cotton polo shirt with a navy and brown trim on the collar and sleeves, and a laurel wreath logo on the left chest.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "blanc",
+   "bleu marine",
+   "bordeaux"
+  ],
+  "description": "Polo en piqué de coton blanc, liserés bleu marine et bordeaux, logo brodé."
+ },
+ {
+  "id": "shorts_01",
+  "file": "shorts_01.png",
+  "category": "shorts",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Short cargo en nylon noir",
+  "caption": "A man wearing black nylon shorts, with pockets on both sides.",
+  "source": "test_00_001_00087",
+  "gender": "homme",
+  "caption_src": "A man wearing black nylon shorts, with pockets on both sides.",
+  "fabric": "nylon",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "noir"
+  ],
+  "description": "Short cargo en nylon noir, taille élastique, poches latérales."
+ },
+ {
+  "id": "shorts_02",
+  "file": "shorts_02.png",
+  "category": "shorts",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Cycliste imprimé bleu",
+  "caption": "A woman is wearing blue shorts with a dark blue tiger print pattern. The shorts are made of athletic material and feature a high waistband with a black Project Rock logo in the center.",
+  "source": "test_00_001_00075",
+  "gender": "femme",
+  "caption_src": "A woman is wearing blue shorts with a dark blue tiger print pattern. The shorts are made of athletic material and feature a high waistband with a black Project Rock logo in the center.",
+  "fabric": "maille_bandage",
+  "stretch": "high",
+  "fit": "moulante",
+  "colors": [
+   "bleu"
+  ],
+  "description": "Short cycliste taille haute, imprimé bleu façon tigre, tissu de sport extensible."
+ },
+ {
+  "id": "skirt_01",
+  "file": "skirt_01.png",
+  "category": "skirt",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Jupe longue plissée blanche",
+  "caption": "The woman is wearing a white pleated skirt, which appears to be made of chiffon material. The skirt has a thin black band at the waist.The woman is wearing a white pleated skirt, which appears to be made of chiffon material. The skirt has a thin black band at the waist.",
+  "source": "test_00_011_00088",
+  "gender": "femme",
+  "caption_src": "The woman is wearing a white pleated skirt, which appears to be made of chiffon material. The skirt has a thin black band at the waist.The woman is wearing a white pleated skirt, which appears to be made of chiffon material. The skirt has a thin black band at the waist.",
+  "fabric": "mousseline",
+  "stretch": "none",
+  "fit": "plissée",
+  "colors": [
+   "blanc"
+  ],
+  "description": "Jupe longue plissée en mousseline blanche, ceinture à liseré bleu."
+ },
+ {
+  "id": "skirt_02",
+  "file": "skirt_02.png",
+  "category": "skirt",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Mini-jupe en taffetas noir",
+  "caption": "A woman is wearing a black taffeta skirt, with a bow tie detail at the waist.",
+  "source": "test_00_010_00079",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black taffeta skirt, with a bow tie detail at the waist.",
+  "fabric": "taffetas",
+  "stretch": "none",
+  "fit": "évasée",
+  "colors": [
+   "noir"
+  ],
+  "description": "Mini-jupe volantée en taffetas noir, nœud à la taille."
+ },
+ {
+  "id": "skirt_03",
+  "file": "skirt_03.png",
+  "category": "shorts",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Short à motif géométrique marron",
+  "caption": "A woman is wearing a brown cotton skirt with a white geometric pattern. The skirt has an elastic waistband and pockets.",
+  "source": "test_00_001_00187",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a brown cotton skirt with a white geometric pattern. The skirt has an elastic waistband and pockets.",
+  "fabric": "coton",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "marron",
+   "blanc"
+  ],
+  "description": "Short en coton marron à motif géométrique blanc, taille élastique."
+ },
+ {
+  "id": "sweater_01",
+  "file": "sweater_01.png",
+  "category": "sweater",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Pull en laine multicolore",
+  "caption": "A woman is wearing a knitted sweater with stripes in shades of grey, light yellow, blue, and light purple, likely made of wool or a wool blend.",
+  "source": "test_00_002_00194",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a knitted sweater with stripes in shades of grey, light yellow, blue, and light purple, likely made of wool or a wool blend.",
+  "fabric": "laine",
+  "stretch": "medium",
+  "fit": "ample",
+  "colors": [
+   "gris",
+   "bleu",
+   "jaune",
+   "marron"
+  ],
+  "description": "Pull en maille de laine, vagues gris, bleu ciel et jaune pâle, une manche marron."
+ },
+ {
+  "id": "sweater_02",
+  "file": "sweater_02.png",
+  "category": "sweater",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Pull en coton rouge",
+  "caption": "A man wearing a red cotton sweater.",
+  "source": "test_00_003_00061",
+  "gender": "homme",
+  "caption_src": "A man wearing a red cotton sweater.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "rouge"
+  ],
+  "description": "Pull col rond en coton rouge, petit motif brodé."
+ },
+ {
+  "id": "sweater_03",
+  "file": "sweater_03.png",
+  "category": "sweater",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Pull jacquard à losanges gris",
+  "caption": "A man is wearing a black and grey argyle knit sweater.",
+  "source": "test_00_003_00040",
+  "gender": "homme",
+  "caption_src": "A man is wearing a black and grey argyle knit sweater.",
+  "fabric": "maille",
+  "stretch": "medium",
+  "fit": "droite",
+  "colors": [
+   "gris",
+   "noir"
+  ],
+  "description": "Pull en maille jacquard à losanges gris et noirs, col rond."
+ },
+ {
+  "id": "top_01",
+  "file": "top_01.png",
+  "category": "top",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "T-shirt bleu canard",
+  "caption": "A woman is wearing a teal cotton T-shirt with short sleeves and seam detailing on the sides.",
+  "source": "test_00_002_00173",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a teal cotton T-shirt with short sleeves and seam detailing on the sides.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "ample",
+  "colors": [
+   "bleu canard"
+  ],
+  "description": "T-shirt en coton bleu canard, col montant, coutures sur les côtés."
+ },
+ {
+  "id": "vest_01",
+  "file": "vest_01.png",
+  "category": "vest",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Doudoune sans manches vert sauge",
+  "caption": "A man is wearing a sage green nylon vest.",
+  "source": "test_00_008_00098",
+  "gender": "homme",
+  "caption_src": "A man is wearing a sage green nylon vest.",
+  "fabric": "nylon",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "vert sauge"
+  ],
+  "description": "Gilet matelassé sans manches en nylon vert sauge, zippé."
+ },
+ {
+  "id": "vest_02",
+  "file": "vest_02.png",
+  "category": "vest",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Gilet tailleur sans manches blanc",
+  "caption": "A woman is wearing a white tweed vest with short sleeves and pink flower-shaped buttons.",
+  "source": "test_00_005_00180",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a white tweed vest with short sleeves and pink flower-shaped buttons.",
+  "fabric": "laine",
+  "stretch": "low",
+  "fit": "ajustée",
+  "colors": [
+   "blanc"
+  ],
+  "description": "Gilet de tailleur sans manches en tweed blanc, revers, boutons fleurs roses."
+ },
+ {
+  "id": "vest_03",
+  "file": "vest_03.png",
+  "category": "vest",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Gilet de costume rayé noir",
+  "caption": "A woman is wearing a black pinstripe waistcoat with gold buttons, which appears to be made of a wool blend fabric.",
+  "source": "test_00_005_00168",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black pinstripe waistcoat with gold buttons, which appears to be made of a wool blend fabric.",
+  "fabric": "laine",
+  "stretch": "low",
+  "fit": "ajustée",
+  "colors": [
+   "noir"
+  ],
+  "description": "Gilet de costume noir à fines rayures, boutons dorés."
+ },
+ {
+  "id": "dress_01",
+  "file": "dress_01.png",
+  "source": "test_00_012_00166",
+  "name": "Robe midi blanche à fleurs",
+  "caption": "A woman is wearing a white cotton midi dress with floral print and a belted waist.",
+  "cutout": "rembg",
+  "coverage": 0.189,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a white cotton midi dress with floral print and a belted waist.",
+  "fabric": "coton",
+  "stretch": "none",
+  "fit": "cintrée",
+  "colors": [
+   "blanc",
+   "à fleurs"
+  ],
+  "description": "Robe midi en coton blanc à fleurs, manches courtes, taille ceinturée."
+ },
+ {
+  "id": "dress_02",
+  "file": "dress_02.png",
+  "source": "test_00_005_00114",
+  "name": "Robe beige à boutons dorés",
+  "caption": "A woman is wearing a beige wool blend dress featuring black trim and gold buttons.",
+  "cutout": "rembg",
+  "coverage": 0.252,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a beige wool blend dress featuring black trim and gold buttons.",
+  "fabric": "laine",
+  "stretch": "low",
+  "fit": "cintrée",
+  "colors": [
+   "beige",
+   "noir"
+  ],
+  "description": "Robe en mélange de laine beige, col tailleur, liserés noirs, boutons dorés."
+ },
+ {
+  "id": "dress_03",
+  "file": "dress_03.png",
+  "source": "test_00_011_00098",
+  "name": "Robe bleu marine à col bleu ciel",
+  "caption": "A woman is wearing a navy blue dress with a light blue collar and belt, likely made of a soft, flowing synthetic fabric.",
+  "cutout": "rembg",
+  "coverage": 0.226,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a navy blue dress with a light blue collar and belt, likely made of a soft, flowing synthetic fabric.",
+  "fabric": "polyester",
+  "stretch": "low",
+  "fit": "cintrée",
+  "colors": [
+   "bleu marine",
+   "bleu ciel"
+  ],
+  "description": "Robe bleu marine à col et ceinture bleu ciel, manches courtes."
+ },
+ {
+  "id": "dress_05",
+  "file": "dress_05.png",
+  "source": "test_00_003_00116",
+  "name": "Robe longue en cachemire beige",
+  "caption": "A woman is wearing a sleeveless beige cashmere dress with a V-neck detail and a side slit.",
+  "cutout": "rembg",
+  "coverage": 0.28,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a sleeveless beige cashmere dress with a V-neck detail and a side slit.",
+  "fabric": "cachemire",
+  "stretch": "medium",
+  "fit": "droite",
+  "colors": [
+   "beige"
+  ],
+  "description": "Robe longue sans manches en cachemire beige, col en V, fente sur le côté."
+ },
+ {
+  "id": "dress_06",
+  "file": "dress_06.png",
+  "source": "test_00_011_00042",
+  "name": "Robe moulante asymétrique verte",
+  "caption": "A woman is wearing a green bandage one-shoulder dress with a side slit.",
+  "cutout": "rembg",
+  "coverage": 0.213,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a green bandage one-shoulder dress with a side slit.",
+  "fabric": "maille_bandage",
+  "stretch": "high",
+  "fit": "moulante",
+  "colors": [
+   "vert"
+  ],
+  "description": "Robe longue moulante une épaule en maille bandage verte, fente."
+ },
+ {
+  "id": "dress_07",
+  "file": "dress_07.png",
+  "source": "test_00_012_00161",
+  "name": "Robe longue en crochet beige et noir",
+  "caption": "A woman is wearing a beige crocheted dress with black floral details.",
+  "cutout": "rembg",
+  "coverage": 0.394,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a beige crocheted dress with black floral details.",
+  "fabric": "crochet",
+  "stretch": "medium",
+  "fit": "ample",
+  "colors": [
+   "beige",
+   "noir"
+  ],
+  "description": "Robe longue en crochet beige à fleurs noires, manches évasées."
+ },
+ {
+  "id": "dress_08",
+  "file": "dress_08.png",
+  "source": "test_00_012_00067",
+  "name": "Robe longue portefeuille imprimée",
+  "caption": "A woman is wearing a black chiffon maxi dress with a wrap V-neck, long sleeves, and a tiered skirt, printed with colorful abstract leaf patterns.",
+  "cutout": "rembg",
+  "coverage": 0.286,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black chiffon maxi dress with a wrap V-neck, long sleeves, and a tiered skirt, printed with colorful abstract leaf patterns.",
+  "fabric": "mousseline",
+  "stretch": "none",
+  "fit": "portefeuille",
+  "colors": [
+   "noir",
+   "multicolore"
+  ],
+  "description": "Robe longue portefeuille en mousseline noire imprimée, manches longues, volants."
+ },
+ {
+  "id": "dress_09",
+  "file": "dress_09.png",
+  "source": "test_00_010_00164",
+  "name": "Robe longue en satin blanc",
+  "caption": "A woman is wearing a white satin dress with lace trim around the bust and waist.",
+  "cutout": "rembg",
+  "coverage": 0.212,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a white satin dress with lace trim around the bust and waist.",
+  "fabric": "satin",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "blanc"
+  ],
+  "description": "Robe longue à bretelles en satin blanc, col en V, dentelle au buste."
+ },
+ {
+  "id": "dress_10",
+  "file": "dress_10.png",
+  "source": "test_00_010_00176",
+  "name": "Robe nuisette en velours noir",
+  "caption": "A woman is wearing a black velvet dress with lace trim.",
+  "cutout": "rembg",
+  "coverage": 0.125,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black velvet dress with lace trim.",
+  "fabric": "velours",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "noir"
+  ],
+  "description": "Robe nuisette en velours noir, bordures en dentelle."
+ },
+ {
+  "id": "dress_11",
+  "file": "dress_11.png",
+  "source": "test_00_011_00156",
+  "name": "Robe midi portefeuille vert d’eau",
+  "caption": "A woman is wearing a light green chiffon midi dress with long sleeves and a wrap-style bodice.",
+  "cutout": "rembg",
+  "coverage": 0.309,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a light green chiffon midi dress with long sleeves and a wrap-style bodice.",
+  "fabric": "mousseline",
+  "stretch": "none",
+  "fit": "portefeuille",
+  "colors": [
+   "vert d’eau"
+  ],
+  "description": "Robe midi en mousseline vert d’eau, col cache-cœur, manches longues."
+ },
+ {
+  "id": "dress_12",
+  "file": "dress_12.png",
+  "source": "test_00_003_00082",
+  "name": "Robe midi noire en lin",
+  "caption": "A woman is wearing a black linen blend midi dress with short sleeves and a notched neckline.",
+  "cutout": "rembg",
+  "coverage": 0.236,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black linen blend midi dress with short sleeves and a notched neckline.",
+  "fabric": "lin",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "noir"
+  ],
+  "description": "Robe midi en lin noir, manches courtes, encolure fendue."
+ },
+ {
+  "id": "dress_13",
+  "file": "dress_13.png",
+  "source": "test_00_012_00040",
+  "name": "Robe longue grise col bénitier",
+  "caption": "A woman is wearing a gray chiffon sleeveless gown with a cowl neckline and pleated skirt.",
+  "cutout": "rembg",
+  "coverage": 0.138,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a gray chiffon sleeveless gown with a cowl neckline and pleated skirt.",
+  "fabric": "mousseline",
+  "stretch": "none",
+  "fit": "plissée",
+  "colors": [
+   "gris"
+  ],
+  "description": "Robe longue sans manches en mousseline grise, col bénitier, jupe plissée."
+ },
+ {
+  "id": "dress_14",
+  "file": "dress_14.png",
+  "source": "test_00_010_00129",
+  "name": "Robe longue rayée épaules dénudées",
+  "caption": "A woman is wearing a striped off-the-shoulder knit dress.",
+  "cutout": "rembg",
+  "coverage": 0.169,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a striped off-the-shoulder knit dress.",
+  "fabric": "maille",
+  "stretch": "medium",
+  "fit": "moulante",
+  "colors": [
+   "marron",
+   "beige"
+  ],
+  "description": "Robe longue en maille rayée marron et beige, épaules dénudées, manches longues."
+ },
+ {
+  "id": "dress_15",
+  "file": "dress_15.png",
+  "source": "test_00_012_00043",
+  "name": "Robe à manches bouffantes violette",
+  "caption": "A woman is wearing a white and purple cotton dress with a square neckline and puffed sleeves.",
+  "cutout": "rembg",
+  "coverage": 0.267,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a white and purple cotton dress with a square neckline and puffed sleeves.",
+  "fabric": "coton",
+  "stretch": "none",
+  "fit": "évasée",
+  "colors": [
+   "blanc",
+   "violet"
+  ],
+  "description": "Robe midi en coton blanc imprimé violet, col carré, manches bouffantes."
+ },
+ {
+  "id": "dress_16",
+  "file": "dress_16.png",
+  "source": "test_00_012_00131",
+  "name": "Robe midi noire à fleurs",
+  "caption": "A woman is wearing a black cotton midi dress with floral print and short sleeves.",
+  "cutout": "rembg",
+  "coverage": 0.278,
+  "category": "dress",
+  "family": "dress",
+  "mask_mode": "overall",
+  "gender": "femme",
+  "caption_src": "A woman is wearing a black cotton midi dress with floral print and short sleeves.",
+  "fabric": "coton",
+  "stretch": "none",
+  "fit": "évasée",
+  "colors": [
+   "noir",
+   "à fleurs"
+  ],
+  "description": "Robe midi en coton noir à petites fleurs, manches courtes, volant en bas."
+ },
+ {
+  "id": "blazer_h01",
+  "file": "blazer_h01.png",
+  "category": "blazer",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Blazer en tweed bleu",
+  "caption": "A man is wearing a blue tweed blazer with a notched lapel, two-button closure, a chest pocket featuring a patterned handkerchief, and khaki pants.",
+  "source": "men_test_0_6_59",
+  "gender": "homme",
+  "caption_src": "A man is wearing a blue tweed blazer with a notched lapel, two-button closure, a chest pocket featuring a patterned handkerchief, and khaki pants.",
+  "fabric": "laine",
+  "stretch": "low",
+  "fit": "ajustée",
+  "colors": [
+   "bleu"
+  ],
+  "description": "Blazer en tweed bleu, revers crantés, deux boutons, pochette."
+ },
+ {
+  "id": "coat_h01",
+  "file": "coat_h01.png",
+  "category": "coat",
+  "family": "upper",
+  "mask_mode": "overall",
+  "name": "Manteau long croisé noir",
+  "caption": "A man is wearing a long, black, double-breasted coat with white stitched accents over a white turtleneck sweater.",
+  "source": "men_test_0_18_176",
+  "gender": "homme",
+  "length": "long",
+  "caption_src": "A man is wearing a long, black, double-breasted coat with white stitched accents over a white turtleneck sweater.",
+  "fabric": "laine",
+  "stretch": "low",
+  "fit": "croisée",
+  "colors": [
+   "noir"
+  ],
+  "description": "Manteau long croisé noir, surpiqûres blanches au col."
+ },
+ {
+  "id": "jacket_h01",
+  "file": "jacket_h01.png",
+  "category": "jacket",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Blouson bomber gris anthracite",
+  "caption": "The image features a young man wearing a dark grey bomber jacket over a black t-shirt and white pants, with a watch on his left wrist.",
+  "source": "men_test_0_17_126",
+  "gender": "homme",
+  "caption_src": "The image features a young man wearing a dark grey bomber jacket over a black t-shirt and white pants, with a watch on his left wrist.",
+  "fabric": "nylon",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "gris anthracite"
+  ],
+  "description": "Blouson bomber zippé gris anthracite, doublure matelassée, bords côtelés."
+ },
+ {
+  "id": "jacket_h02",
+  "file": "jacket_h02.png",
+  "category": "jacket",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Veste imperméable verte à capuche",
+  "caption": "A man is wearing a green nylon hooded jacket with a front zipper.",
+  "source": "men_test_0_8_173",
+  "gender": "homme",
+  "caption_src": "A man is wearing a green nylon hooded jacket with a front zipper.",
+  "fabric": "nylon",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "vert"
+  ],
+  "description": "Veste imperméable en nylon vert, capuche, zip devant."
+ },
+ {
+  "id": "jeans_h01",
+  "file": "jeans_h01.png",
+  "category": "jeans",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Jean noir déchiré",
+  "caption": "A man is wearing black denim jeans, the jeans are ripped and have some white paint splatter detail.",
+  "source": "men_test_0_7_77",
+  "gender": "homme",
+  "caption_src": "A man is wearing black denim jeans, the jeans are ripped and have some white paint splatter detail.",
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "slim",
+  "colors": [
+   "noir"
+  ],
+  "description": "Jean slim noir déchiré, taches de peinture blanche."
+ },
+ {
+  "id": "pants_h01",
+  "file": "pants_h01.png",
+  "category": "jeans",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Jean noir droit",
+  "caption": "A man is wearing black denim long pants, the pants are simple in design and solid black.",
+  "source": "men_test_0_7_68",
+  "gender": "homme",
+  "caption_src": "A man is wearing black denim long pants, the pants are simple in design and solid black.",
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "noir"
+  ],
+  "description": "Jean droit en denim noir uni."
+ },
+ {
+  "id": "shirt_h01",
+  "file": "shirt_h01.png",
+  "category": "shirt",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Chemise noire à fleurs",
+  "caption": "A man is wearing a black short-sleeved viscose shirt with an all-over floral print and a collared neckline.",
+  "source": "men_test_0_14_93",
+  "gender": "homme",
+  "caption_src": "A man is wearing a black short-sleeved viscose shirt with an all-over floral print and a collared neckline.",
+  "fabric": "viscose",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "noir",
+   "à fleurs"
+  ],
+  "description": "Chemise manches courtes en viscose noire à fleurs grises."
+ },
+ {
+  "id": "shirt_h02",
+  "file": "shirt_h02.png",
+  "category": "top",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Polo blanc",
+  "caption": "A man is wearing a white polyester polo shirt.",
+  "source": "men_test_0_3_4",
+  "gender": "homme",
+  "caption_src": "A man is wearing a white polyester polo shirt.",
+  "fabric": "polyester",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "blanc"
+  ],
+  "description": "Polo blanc à manches courtes, col chemise."
+ },
+ {
+  "id": "shorts_h01",
+  "file": "shorts_h01.png",
+  "category": "shorts",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Short bleu marine à motif",
+  "caption": "A man is wearing navy blue patterned shorts, the fabric is probably some kind of woven or synthetic material, like polyester. The shorts have an elastic waistband with a drawstring.",
+  "source": "men_test_0_2_58",
+  "gender": "homme",
+  "caption_src": "A man is wearing navy blue patterned shorts, the fabric is probably some kind of woven or synthetic material, like polyester. The shorts have an elastic waistband with a drawstring.",
+  "fabric": "polyester",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "bleu marine"
+  ],
+  "description": "Short bleu marine à motif ton sur ton, taille élastique à cordon."
+ },
+ {
+  "id": "shorts_h02",
+  "file": "shorts_h02.png",
+  "category": "shorts",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Short en jean gris délavé",
+  "caption": "A man is wearing a pair of dark wash denim shorts, the shorts have a silver chain hanging from the waist.",
+  "source": "men_test_0_10_77",
+  "gender": "homme",
+  "caption_src": "A man is wearing a pair of dark wash denim shorts, the shorts have a silver chain hanging from the waist.",
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "gris"
+  ],
+  "description": "Short en jean gris délavé, cinq poches."
+ },
+ {
+  "id": "vest_h02",
+  "file": "vest_h02.png",
+  "category": "vest",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Gilet polaire marron zippé",
+  "caption": "A man is wearing a brown fleece vest with a zipper closure and a khaki nylon pocket on the chest.",
+  "source": "men_test_0_7_189",
+  "gender": "homme",
+  "caption_src": "A man is wearing a brown fleece vest with a zipper closure and a khaki nylon pocket on the chest.",
+  "fabric": "polaire",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "marron",
+   "beige"
+  ],
+  "description": "Gilet sans manches en polaire marron, zip, poche poitrine beige."
+ },
+ {
+  "id": "hoodie_h03",
+  "file": "hoodie_h03.png",
+  "category": "hoodie",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Sweat à capuche turquoise",
+  "caption": "A man is wearing a turquoise cotton hoodie.",
+  "source": "train_04_001_00173",
+  "gender": "homme",
+  "view": "face",
+  "caption_src": "A man is wearing a turquoise cotton hoodie.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "turquoise"
+  ],
+  "description": "Sweat à capuche en coton turquoise, petit logo brodé, poche kangourou."
+ },
+ {
+  "id": "hoodie_04",
+  "file": "hoodie_04.png",
+  "category": "hoodie",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Sweat à capuche bleu délavé",
+  "caption": "A woman is wearing a blue cotton hoodie with a kangaroo pocket and embroidered text on the chest and sleeve.",
+  "source": "test_00_003_00159",
+  "gender": "femme",
+  "view": "face",
+  "caption_src": "A woman is wearing a blue cotton hoodie with a kangaroo pocket and embroidered text on the chest and sleeve.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "ample",
+  "colors": [
+   "bleu"
+  ],
+  "description": "Sweat à capuche en coton bleu délavé, broderies poitrine et manche, poche kangourou."
+ },
+ {
+  "id": "jacket_04",
+  "file": "jacket_04.png",
+  "category": "jacket",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Veste en lin beige manches 3/4",
+  "caption": "A woman is wearing a beige linen three-quarter sleeve jacket with front pockets.",
+  "source": "train_04_012_00054",
+  "gender": "femme",
+  "view": "face",
+  "caption_src": "A woman is wearing a beige linen three-quarter sleeve jacket with front pockets.",
+  "fabric": "lin",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "beige rosé"
+  ],
+  "description": "Veste sans col en lin beige rosé, manches 3/4, deux poches plaquées."
+ },
+ {
+  "id": "blazer_04",
+  "file": "blazer_04.png",
+  "category": "blazer",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Blazer en lin blanc à liens",
+  "caption": "A woman is posing in a full white linen suit featuring a blazer with unique string tie detailing on the pockets and shoulders, paired with cropped, wide-legged pants and white sneakers.",
+  "source": "train_05_017_00156",
+  "gender": "femme",
+  "view": "face",
+  "caption_src": "A woman is posing in a full white linen suit featuring a blazer with unique string tie detailing on the pockets and shoulders, paired with cropped, wide-legged pants and white sneakers.",
+  "fabric": "lin",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "blanc"
+  ],
+  "description": "Blazer en lin blanc, liens noués sur le devant, un bouton."
+ },
+ {
+  "id": "hoodie_h05",
+  "file": "hoodie_h05.png",
+  "category": "hoodie",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Sweat à capuche bordeaux",
+  "caption": "A man is wearing a red cotton hoodie with white drawstrings.",
+  "source": "train_03_027_00061",
+  "gender": "homme",
+  "view": "face",
+  "caption_src": "A man is wearing a red cotton hoodie with white drawstrings.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "bordeaux"
+  ],
+  "description": "Sweat à capuche en coton bordeaux, cordons blancs, poche kangourou."
+ },
+ {
+  "id": "hoodie_h06",
+  "file": "hoodie_h06.png",
+  "category": "hoodie",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Sweat à capuche bleu marine",
+  "caption": "A man is wearing a blue cotton hoodie with a kangaroo pocket and drawstrings.",
+  "source": "train_04_005_00202",
+  "gender": "homme",
+  "view": "face",
+  "caption_src": "A man is wearing a blue cotton hoodie with a kangaroo pocket and drawstrings.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "ample",
+  "colors": [
+   "bleu marine"
+  ],
+  "description": "Sweat à capuche en coton bleu marine, petite inscription brodée, poche kangourou."
+ },
+ {
+  "id": "pants_h03",
+  "file": "pants_h03.png",
+  "category": "jeans",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Jean droit bleu",
+  "caption": "A man is wearing blue denim jeans, and the pants have no visible details.",
+  "source": "train_02_001_00164",
+  "gender": "homme",
+  "view": "face",
+  "caption_src": "A man is wearing blue denim jeans, and the pants have no visible details.",
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "bleu"
+  ],
+  "description": "Jean droit en denim bleu moyen, cinq poches."
+ },
+ {
+  "id": "vest_h03",
+  "file": "vest_h03.png",
+  "category": "vest",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Doudoune sans manches kaki",
+  "caption": "A man is wearing a green quilted nylon vest.",
+  "source": "train_05_017_00045",
+  "gender": "homme",
+  "view": "face",
+  "caption_src": "A man is wearing a green quilted nylon vest.",
+  "fabric": "nylon",
+  "stretch": "none",
+  "fit": "droite",
+  "colors": [
+   "kaki"
+  ],
+  "description": "Gilet matelassé sans manches en nylon kaki, col rond, boutons pression."
+ },
+ {
+  "id": "top_h03",
+  "file": "top_h03.png",
+  "category": "top",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Débardeur noir",
+  "caption": "A man is wearing a black cotton sleeveless top.",
+  "source": "train_03_024_00043",
+  "gender": "homme",
+  "view": "face",
+  "caption_src": "A man is wearing a black cotton sleeveless top.",
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "noir"
+  ],
+  "description": "Débardeur large en coton noir, petite inscription brodée."
+ },
+ {
+  "id": "jeans_04",
+  "file": "jeans_04.png",
+  "category": "jeans",
+  "family": "lower",
+  "mask_mode": "lower",
+  "name": "Jean droit brut",
+  "caption": "A woman is wearing dark blue denim straight-leg jeans. The jeans have visible stitching details and a classic five-pocket design.",
+  "source": "train_02_012_00220",
+  "gender": "femme",
+  "view": "face",
+  "caption_src": "A woman is wearing dark blue denim straight-leg jeans. The jeans have visible stitching details and a classic five-pocket design.",
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "droite",
+  "colors": [
+   "bleu foncé"
+  ],
+  "description": "Jean droit en denim brut bleu foncé, coutures visibles."
+ },
+ {
+  "id": "shirt_04",
+  "file": "shirt_04.png",
+  "category": "shirt",
+  "family": "upper",
+  "mask_mode": "upper",
+  "name": "Chemise en lin blanche manches courtes",
+  "caption": "A woman is wearing a white linen button-down shirt with short sleeves.",
+  "source": "train_03_023_00089",
+  "gender": "femme",
+  "view": "face",
+  "caption_src": "A woman is wearing a white linen button-down shirt with short sleeves.",
+  "fabric": "lin",
+  "stretch": "none",
+  "fit": "ample",
+  "colors": [
+   "blanc"
+  ],
+  "description": "Chemise ample en lin blanc, manches courtes, col classique."
+ },
+ {
+  "id": "hat_01",
+  "file": "hat_01.png",
+  "category": "hat",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Chapeau fedora blanc à ruban noir",
+  "caption": "A white wool felt fedora hat with a black grosgrain band. Composition: 100% laine.",
+  "gender": "femme",
+  "sizes": [
+   "55",
+   "56",
+   "57",
+   "58",
+   "59"
+  ],
+  "hex": "#91908e",
+  "composition": [
+   {
+    "fibre": "laine",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "cap_h01",
+  "file": "cap_h01.png",
+  "category": "cap",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Casquette en coton bleu marine",
+  "caption": "An entirely dark navy blue cotton baseball cap, all navy, curved visor. Composition: 100% coton.",
+  "gender": "homme",
+  "sizes": [
+   "taille unique réglable"
+  ],
+  "hex": "#1b212e",
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "beanie_01",
+  "file": "beanie_01.png",
+  "category": "beanie",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Bonnet en maille de laine crème",
+  "caption": "A cream ribbed knit wool beanie with a folded cuff. Composition: 70% laine, 30% polyamide.",
+  "gender": "femme",
+  "sizes": [
+   "taille unique"
+  ],
+  "hex": "#bbb0a2",
+  "composition": [
+   {
+    "fibre": "laine",
+    "pct": 70
+   },
+   {
+    "fibre": "polyamide",
+    "pct": 30
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "sunglasses_01",
+  "file": "sunglasses_01.png",
+  "category": "sunglasses",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Lunettes de soleil acétate écaille",
+  "caption": "Tortoiseshell acetate cat-eye sunglasses with brown lenses, front view, temples folded. Composition: 100% acétate.",
+  "gender": "femme",
+  "sizes": [
+   "M (135-140 mm)"
+  ],
+  "hex": "#4e382f",
+  "composition": [
+   {
+    "fibre": "acétate",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "sunglasses_h01",
+  "file": "sunglasses_h01.png",
+  "category": "sunglasses",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Lunettes aviateur métal doré",
+  "caption": "Gold metal aviator sunglasses with green lenses, front view, temples folded. Composition: 100% métal.",
+  "gender": "homme",
+  "sizes": [
+   "L (> 140 mm)"
+  ],
+  "hex": "#566d5d",
+  "composition": [
+   {
+    "fibre": "métal",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "bag_01",
+  "file": "bag_01.png",
+  "category": "bag",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Sac à main en cuir camel",
+  "caption": "A camel brown (tan caramel colour) leather structured handbag with a top handle, whole bag visible. Composition: 100% cuir.",
+  "gender": "femme",
+  "sizes": [
+   "taille unique"
+  ],
+  "hex": "#885c41",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "scarf_01",
+  "file": "scarf_01.png",
+  "category": "scarf",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Écharpe en laine à carreaux",
+  "caption": "A red and grey plaid wool scarf neatly folded. Composition: 100% laine.",
+  "gender": "femme",
+  "sizes": [
+   "180 × 30 cm"
+  ],
+  "hex": "#624447",
+  "composition": [
+   {
+    "fibre": "laine",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "belt_h01",
+  "file": "belt_h01.png",
+  "category": "belt",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Ceinture en cuir noir boucle argent",
+  "caption": "A black leather belt with a silver buckle, coiled. Composition: 100% cuir.",
+  "gender": "homme",
+  "sizes": [
+   "85",
+   "90",
+   "95",
+   "100",
+   "105"
+  ],
+  "hex": "#5f5f5d",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "watch_h01",
+  "file": "watch_h01.png",
+  "category": "watch",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Montre acier bracelet métal",
+  "caption": "A stainless steel wristwatch with a white dial and steel bracelet. Composition: 100% acier.",
+  "gender": "homme",
+  "sizes": [
+   "bracelet réglable"
+  ],
+  "hex": "#9a9997",
+  "composition": [
+   {
+    "fibre": "acier",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "necklace_01",
+  "file": "necklace_01.png",
+  "category": "necklace",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Collier fin plaqué or avec pendentif",
+  "caption": "A thin gold chain necklace with a small round pendant, laid flat in a U shape. Composition: 100% laiton plaqué or.",
+  "gender": "femme",
+  "sizes": [
+   "42 cm + 5 cm"
+  ],
+  "hex": "#ac9a7e",
+  "composition": [
+   {
+    "fibre": "laiton plaqué or",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "earrings_01",
+  "file": "earrings_01.png",
+  "category": "earrings",
+  "family": "accessory",
+  "mask_mode": "none",
+  "name": "Créoles dorées",
+  "caption": "A pair of small gold hoop earrings. Composition: 100% laiton plaqué or.",
+  "gender": "femme",
+  "sizes": [
+   "diamètre 25 mm"
+  ],
+  "hex": "#b5a484",
+  "composition": [
+   {
+    "fibre": "laiton plaqué or",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "sneakers_01",
+  "file": "sneakers_01.png",
+  "category": "sneakers",
+  "family": "shoes",
+  "mask_mode": "none",
+  "name": "Baskets en cuir blanc",
+  "caption": "A pair of white leather low-top sneakers, side view. Composition: 100% cuir.",
+  "gender": "femme",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "hex": "#b8b7b5",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "sneakers_h01",
+  "file": "sneakers_h01.png",
+  "category": "sneakers",
+  "family": "shoes",
+  "mask_mode": "none",
+  "name": "Chaussures de running grises",
+  "caption": "A pair of grey mesh running shoes, side view. Composition: 80% polyester (maille), 20% caoutchouc.",
+  "gender": "homme",
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "hex": "#8b8d91",
+  "composition": [
+   {
+    "fibre": "polyester (maille)",
+    "pct": 80
+   },
+   {
+    "fibre": "caoutchouc",
+    "pct": 20
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "boots_01",
+  "file": "boots_01.png",
+  "category": "boots",
+  "family": "shoes",
+  "mask_mode": "none",
+  "name": "Bottines en cuir marron",
+  "caption": "Exactly two dark brown leather ankle boots standing side by side, low block heel, side view, isolated. Composition: 100% cuir.",
+  "gender": "femme",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "hex": "#3a2f2b",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "heels_01",
+  "file": "heels_01.png",
+  "category": "heels",
+  "family": "shoes",
+  "mask_mode": "none",
+  "name": "Escarpins en cuir noir et blanc",
+  "caption": "Black and white leather pointed-toe pumps with a stiletto heel. Composition: 100% cuir.",
+  "gender": "femme",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "hex": "#575657",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "sandals_01",
+  "file": "sandals_01.png",
+  "category": "sandals",
+  "family": "shoes",
+  "mask_mode": "none",
+  "name": "Sandales plates en cuir",
+  "caption": "A pair of tan leather flat strappy sandals. Composition: 100% cuir.",
+  "gender": "femme",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "hex": "#89593b",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "loafers_h01",
+  "file": "loafers_h01.png",
+  "category": "loafers",
+  "family": "shoes",
+  "mask_mode": "none",
+  "name": "Mocassins en cuir marron",
+  "caption": "A pair of dark brown leather penny loafers, side view. Composition: 100% cuir.",
+  "gender": "homme",
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "hex": "#403430",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "baby_bodysuit_01",
+  "file": "baby_bodysuit_01.png",
+  "category": "baby_bodysuit",
+  "family": "baby",
+  "mask_mode": "none",
+  "name": "Body bébé en coton bio",
+  "caption": "A white short-sleeved organic cotton baby bodysuit with snap buttons, laid flat. Composition: 100% coton bio.",
+  "gender": "femme",
+  "sizes": [
+   "1 mois",
+   "3 mois",
+   "6 mois",
+   "12 mois",
+   "18 mois"
+  ],
+  "hex": "#d4d3d4",
+  "composition": [
+   {
+    "fibre": "coton bio",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "baby_sleepsuit_01",
+  "file": "baby_sleepsuit_01.png",
+  "category": "baby_sleepsuit",
+  "family": "baby",
+  "mask_mode": "none",
+  "name": "Pyjama bébé en velours",
+  "caption": "A light blue velour baby sleepsuit with feet and front snaps, laid flat. Composition: 80% coton, 20% polyester.",
+  "gender": "femme",
+  "sizes": [
+   "1 mois",
+   "3 mois",
+   "6 mois",
+   "12 mois"
+  ],
+  "hex": "#9cacb9",
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 80
+   },
+   {
+    "fibre": "polyester",
+    "pct": 20
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "baby_dress_01",
+  "file": "baby_dress_01.png",
+  "category": "baby_dress",
+  "family": "baby",
+  "mask_mode": "none",
+  "name": "Robe bébé à smocks",
+  "caption": "A pink cotton smocked baby dress with short sleeves, laid flat. Composition: 100% coton.",
+  "gender": "femme",
+  "sizes": [
+   "6 mois",
+   "12 mois",
+   "18 mois",
+   "24 mois"
+  ],
+  "hex": "#c6a3a9",
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "baby_hat_01",
+  "file": "baby_hat_01.png",
+  "category": "baby_hat",
+  "family": "baby",
+  "mask_mode": "none",
+  "name": "Bonnet bébé en maille",
+  "caption": "A small beige knitted baby bonnet hat with ties. Composition: 100% coton.",
+  "gender": "femme",
+  "sizes": [
+   "0-3 mois",
+   "3-6 mois",
+   "6-12 mois"
+  ],
+  "hex": "#a7988a",
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "baby_booties_01",
+  "file": "baby_booties_01.png",
+  "category": "baby_booties",
+  "family": "baby",
+  "mask_mode": "none",
+  "name": "Chaussons bébé en laine",
+  "caption": "A pair of soft grey knitted baby booties. Composition: 100% laine.",
+  "gender": "femme",
+  "sizes": [
+   "0-6 mois",
+   "6-12 mois"
+  ],
+  "hex": "#818083",
+  "composition": [
+   {
+    "fibre": "laine",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "bra_01",
+  "file": "bra_01.png",
+  "category": "bra",
+  "family": "underwear",
+  "mask_mode": "none",
+  "name": "Soutien-gorge en dentelle noire",
+  "caption": "A black lace underwire bra, product flat lay. Composition: 85% polyamide, 15% élasthanne.",
+  "gender": "femme",
+  "sizes": [
+   "85B",
+   "90B",
+   "90C",
+   "95C",
+   "100D"
+  ],
+  "hex": "#403c3d",
+  "composition": [
+   {
+    "fibre": "polyamide",
+    "pct": 85
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 15
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "bra_02",
+  "file": "bra_02.png",
+  "category": "bra",
+  "family": "underwear",
+  "mask_mode": "none",
+  "name": "Soutien-gorge t-shirt nude",
+  "caption": "A nude beige seamless molded t-shirt bra, product flat lay. Composition: 80% polyamide, 20% élasthanne.",
+  "gender": "femme",
+  "sizes": [
+   "85A",
+   "90B",
+   "95C",
+   "100D",
+   "105E"
+  ],
+  "hex": "#bea996",
+  "composition": [
+   {
+    "fibre": "polyamide",
+    "pct": 80
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 20
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "sports_bra_01",
+  "file": "sports_bra_01.png",
+  "category": "sports_bra",
+  "family": "underwear",
+  "mask_mode": "none",
+  "name": "Brassière de sport",
+  "caption": "A teal sports bra with wide straps, product flat lay. Composition: 80% polyester, 20% élasthanne.",
+  "gender": "femme",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "hex": "#8b999b",
+  "composition": [
+   {
+    "fibre": "polyester",
+    "pct": 80
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 20
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "briefs_01",
+  "file": "briefs_01.png",
+  "category": "briefs",
+  "family": "underwear",
+  "mask_mode": "none",
+  "name": "Culotte en coton",
+  "caption": "A pair of white cotton women's briefs, product flat lay. Composition: 95% coton, 5% élasthanne.",
+  "gender": "femme",
+  "sizes": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42",
+   "44"
+  ],
+  "hex": "#ccccd0",
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 95
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 5
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "boxers_h01",
+  "file": "boxers_h01.png",
+  "category": "boxers",
+  "family": "underwear",
+  "mask_mode": "none",
+  "name": "Boxer en coton stretch",
+  "caption": "A pair of navy blue stretch cotton men's boxer briefs, product flat lay. Composition: 95% coton, 5% élasthanne.",
+  "gender": "homme",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "hex": "#656979",
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 95
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 5
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "briefs_h01",
+  "file": "briefs_h01.png",
+  "category": "briefs",
+  "family": "underwear",
+  "mask_mode": "none",
+  "name": "Slip homme en coton",
+  "caption": "A pair of grey cotton men's briefs, product flat lay. Composition: 95% coton, 5% élasthanne.",
+  "gender": "homme",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "hex": "#767478",
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 95
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 5
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ },
+ {
+  "id": "kids_dress_01",
+  "file": "kids_dress_01.png",
+  "category": "kids_dress",
+  "category_fr": "robe enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Robe fille en coton à petites fleurs",
+  "caption": "A small pink cotton poplin dress with a tiny white flower print, short puff sleeves, round collar, flared knee-length skirt, children's clothing size, flat lay. Composition: 100% coton.",
+  "gender": "fille",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#e9d9d8",
+  "colors": [
+   "rose",
+   "blanc"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 100
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "évasée",
+  "description": "Robe fille en popeline de coton rose à petites fleurs blanches, manches courtes bouffantes, col rond, jupe évasée au genou, fermeture boutonnée dans le dos. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants",
+  "length": "genou"
+ },
+ {
+  "id": "kids_tshirt_01",
+  "file": "kids_tshirt_01.png",
+  "category": "kids_tshirt",
+  "category_fr": "t-shirt enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "T-shirt enfant rayé marine et blanc",
+  "caption": "A small navy blue and white breton striped cotton jersey t-shirt, short sleeves, crew neck, children's clothing size, flat lay. Composition: 100% coton biologique.",
+  "gender": "mixte",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#303546",
+  "colors": [
+   "bleu marine",
+   "blanc"
+  ],
+  "composition": [
+   {
+    "fibre": "coton biologique",
+    "pct": 100
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "description": "T-shirt enfant en jersey de coton biologique à rayures marinière bleu marine et blanc, manches courtes, col rond. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants"
+ },
+ {
+  "id": "kids_sweatshirt_01",
+  "file": "kids_sweatshirt_01.png",
+  "category": "kids_sweatshirt",
+  "category_fr": "sweat enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Sweat à capuche enfant vert sauge",
+  "caption": "A small sage green fleece hooded sweatshirt with kangaroo pocket and ribbed cuffs, children's clothing size, flat lay. Composition: 80% coton, 20% polyester.",
+  "gender": "mixte",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#7e8e79",
+  "colors": [
+   "vert sauge"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 80
+   },
+   {
+    "fibre": "polyester",
+    "pct": 20
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "medium",
+  "fit": "décontractée",
+  "description": "Sweat à capuche enfant en molleton gratté vert sauge, poche kangourou, poignets et bas côtelés. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants"
+ },
+ {
+  "id": "kids_jeans_01",
+  "file": "kids_jeans_01.png",
+  "category": "kids_jeans",
+  "category_fr": "jean enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Jean enfant droit bleu, taille réglable",
+  "caption": "A small pair of mid blue straight-leg denim jeans with five pockets, children's clothing size, legs straight, flat lay. Composition: 98% coton, 2% élasthanne.",
+  "gender": "mixte",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#435b76",
+  "colors": [
+   "bleu"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 98
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 2
+   }
+  ],
+  "fabric": "denim",
+  "stretch": "low",
+  "fit": "droite",
+  "description": "Jean enfant coupe droite en denim bleu moyen légèrement stretch, taille réglable par boutonnière élastique intérieure, cinq poches. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants",
+  "length": "longue"
+ },
+ {
+  "id": "kids_leggings_01",
+  "file": "kids_leggings_01.png",
+  "category": "kids_leggings",
+  "category_fr": "legging enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Legging fille en coton stretch bleu marine",
+  "caption": "A small pair of plain navy blue stretch cotton leggings with elastic waistband, ankle length, children's clothing size, flat lay. Composition: 95% coton, 5% élasthanne.",
+  "gender": "fille",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#2b2d42",
+  "colors": [
+   "bleu marine"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 95
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 5
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "high",
+  "fit": "ajustée",
+  "description": "Legging fille en jersey de coton stretch bleu marine uni, taille élastique, longueur cheville. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants",
+  "length": "longue"
+ },
+ {
+  "id": "kids_skirt_01",
+  "file": "kids_skirt_01.png",
+  "category": "kids_skirt",
+  "category_fr": "jupe enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Jupe fille plissée en velours côtelé moutarde",
+  "caption": "A small mustard yellow fine corduroy pleated skirt with elastic back waistband, above-knee length, children's clothing size, flat lay. Composition: 100% coton (velours côtelé).",
+  "gender": "fille",
+  "sizes": [
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#c48b23",
+  "colors": [
+   "moutarde"
+  ],
+  "composition": [
+   {
+    "fibre": "coton (velours côtelé)",
+    "pct": 100
+   }
+  ],
+  "fabric": "velours",
+  "stretch": "low",
+  "fit": "plissée",
+  "description": "Jupe fille en velours côtelé fin moutarde, plis creux, taille élastique dans le dos, longueur au-dessus du genou. Tableau des tailles (mensurations du corps, cm) — 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants",
+  "length": "genou"
+ },
+ {
+  "id": "kids_shirt_01",
+  "file": "kids_shirt_01.png",
+  "category": "kids_shirt",
+  "category_fr": "chemise enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Chemise garçon à carreaux vichy bleu",
+  "caption": "A small blue and white gingham check cotton shirt with classic collar, long sleeves and button front, children's clothing size, flat lay. Composition: 100% coton.",
+  "gender": "garçon",
+  "sizes": [
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#8996b0",
+  "colors": [
+   "bleu",
+   "blanc"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 100
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "description": "Chemise garçon en popeline de coton à carreaux vichy bleu et blanc, col classique, manches longues, boutonnage devant. Tableau des tailles (mensurations du corps, cm) — 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants"
+ },
+ {
+  "id": "kids_pants_01",
+  "file": "kids_pants_01.png",
+  "category": "kids_pants",
+  "category_fr": "pantalon enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Pantalon chino garçon beige",
+  "caption": "A small pair of beige cotton twill chino trousers with slanted pockets, children's clothing size, legs straight, flat lay. Composition: 98% coton, 2% élasthanne.",
+  "gender": "garçon",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#c8b190",
+  "colors": [
+   "beige"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 98
+   },
+   {
+    "fibre": "élasthanne",
+    "pct": 2
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "low",
+  "fit": "droite",
+  "description": "Pantalon chino garçon en twill de coton beige légèrement stretch, taille réglable, poches italiennes. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants",
+  "length": "longue"
+ },
+ {
+  "id": "kids_shorts_01",
+  "file": "kids_shorts_01.png",
+  "category": "kids_shorts",
+  "category_fr": "short enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Short garçon en molleton gris chiné",
+  "caption": "A small pair of heather grey cotton jersey shorts with elastic drawstring waist, children's clothing size, flat lay. Composition: 100% coton.",
+  "gender": "garçon",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#9fa0a3",
+  "colors": [
+   "gris"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 100
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "medium",
+  "fit": "décontractée",
+  "description": "Short garçon en molleton de coton gris chiné, taille élastique et cordon, deux poches, longueur mi-cuisse. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants",
+  "length": "mi-cuisse"
+ },
+ {
+  "id": "kids_pyjama_01",
+  "file": "kids_pyjama_01.png",
+  "category": "kids_pyjama",
+  "category_fr": "pyjama enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Pyjama enfant en coton à étoiles",
+  "caption": "A small two-piece navy blue cotton jersey pajama set with a tiny yellow star print, long-sleeved top placed above matching long trousers with ribbed cuffs, children's clothing size, flat lay. Composition: 100% coton.",
+  "gender": "mixte",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#363b50",
+  "colors": [
+   "bleu marine",
+   "jaune"
+  ],
+  "composition": [
+   {
+    "fibre": "coton",
+    "pct": 100
+   }
+  ],
+  "fabric": "coton",
+  "stretch": "medium",
+  "fit": "ajustée",
+  "description": "Pyjama enfant 2 pièces en jersey de coton bleu marine à petites étoiles jaunes : haut manches longues et pantalon à poignets côtelés, coupe près du corps. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants"
+ },
+ {
+  "id": "kids_puffer_01",
+  "file": "kids_puffer_01.png",
+  "category": "kids_puffer",
+  "category_fr": "doudoune enfant",
+  "family": "kids",
+  "mask_mode": "none",
+  "name": "Doudoune enfant à capuche rouge",
+  "caption": "A small red quilted puffer jacket with hood, front zip and elastic cuffs, hip length, children's clothing size, flat lay. Composition: 100% polyamide.",
+  "gender": "mixte",
+  "sizes": [
+   "2-3 ans",
+   "3-4 ans",
+   "4-5 ans",
+   "5-6 ans",
+   "6-7 ans",
+   "7-8 ans",
+   "8-9 ans",
+   "9-10 ans",
+   "10-11 ans",
+   "11-12 ans"
+  ],
+  "size_chart": [
+   [
+    "2-3 ans",
+    53,
+    51,
+    56
+   ],
+   [
+    "3-4 ans",
+    55,
+    52,
+    58
+   ],
+   [
+    "4-5 ans",
+    57,
+    53,
+    60
+   ],
+   [
+    "5-6 ans",
+    59,
+    54,
+    63
+   ],
+   [
+    "6-7 ans",
+    61,
+    55,
+    65
+   ],
+   [
+    "7-8 ans",
+    64,
+    57,
+    68
+   ],
+   [
+    "8-9 ans",
+    67,
+    59,
+    71
+   ],
+   [
+    "9-10 ans",
+    70,
+    61,
+    74
+   ],
+   [
+    "10-11 ans",
+    73,
+    63,
+    77
+   ],
+   [
+    "11-12 ans",
+    76,
+    65,
+    81
+   ]
+  ],
+  "size_heights": {
+   "2-3 ans": [
+    92,
+    98
+   ],
+   "3-4 ans": [
+    98,
+    104
+   ],
+   "4-5 ans": [
+    104,
+    110
+   ],
+   "5-6 ans": [
+    110,
+    116
+   ],
+   "6-7 ans": [
+    116,
+    122
+   ],
+   "7-8 ans": [
+    122,
+    128
+   ],
+   "8-9 ans": [
+    128,
+    134
+   ],
+   "9-10 ans": [
+    134,
+    140
+   ],
+   "10-11 ans": [
+    140,
+    146
+   ],
+   "11-12 ans": [
+    146,
+    152
+   ]
+  },
+  "hex": "#bc1e2c",
+  "colors": [
+   "rouge"
+  ],
+  "composition": [
+   {
+    "fibre": "polyamide",
+    "pct": 100
+   }
+  ],
+  "fabric": "polyamide",
+  "stretch": "none",
+  "fit": "droite",
+  "description": "Doudoune enfant matelassée rouge à capuche, garnissage synthétique (100 % polyester), fermeture zippée, poignets élastiques, longueur hanche. Tableau des tailles (mensurations du corps, cm) — 2-3 ans : stature 92-98, poitrine 53, taille 51, hanches 56; 3-4 ans : stature 98-104, poitrine 55, taille 52, hanches 58; 4-5 ans : stature 104-110, poitrine 57, taille 53, hanches 60; 5-6 ans : stature 110-116, poitrine 59, taille 54, hanches 63; 6-7 ans : stature 116-122, poitrine 61, taille 55, hanches 65; 7-8 ans : stature 122-128, poitrine 64, taille 57, hanches 68; 8-9 ans : stature 128-134, poitrine 67, taille 59, hanches 71; 9-10 ans : stature 134-140, poitrine 70, taille 61, hanches 74; 10-11 ans : stature 140-146, poitrine 73, taille 63, hanches 77; 11-12 ans : stature 146-152, poitrine 76, taille 65, hanches 81.",
+  "generated": true,
+  "image_label": "Image générée par IA",
+  "ai_image": {
+   "label": "Image générée par IA",
+   "model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "kind": "packshot à plat, vêtement seul",
+   "person_check": "CLIP zéro-shot, seuil 0.2"
+  },
+  "view": "face",
+  "collection": "enfants",
+  "length": "hanche"
+ },
+ {
+  "id": "heels_02",
+  "file": "heels_02.png",
+  "category": "heels",
+  "family": "shoes",
+  "mask_mode": "none",
+  "name": "Escarpins en cuir noir",
+  "caption": "Black leather pointed-toe pumps with a stiletto heel. Composition: 100% cuir.",
+  "gender": "femme",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "hex": "#1b1a1b",
+  "composition": [
+   {
+    "fibre": "cuir",
+    "pct": 100
+   }
+  ],
+  "generated": true,
+  "view": "face"
+ }
+]

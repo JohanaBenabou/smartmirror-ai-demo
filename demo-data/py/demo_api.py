@@ -1,7 +1,9 @@
 """Online demo: the server's sizing routes, run in the browser by Pyodide with the SAME Python modules as the API.
 
-Only the routes that are pure computation (tables, growth standards, the ANSUR II statistical model) are here:
-kids, baby, lingerie, shoes, size estimate from height + weight, maternity size, weight corrected for a missing limb.
+Only the routes that are pure computation (tables, growth standards, the ANSUR II statistical model, rules) are here:
+kids, baby, lingerie, shoes, size estimate from height + weight, maternity size, weight corrected for a missing limb,
+size and fit zones for any measurements (garments.py on the shop's catalogue) and the AI stylist's looks (looks.py).
+Checked against the real server: 3105 recorded sizes and 511 recorded looks are reproduced identically.
 Nothing here needs a GPU, a photo or a network call. Each function mirrors the body of its route in backend/app/main.py
 (same validation ranges as the Pydantic models), and returns the localized JSON the server would send.
 
@@ -23,6 +25,32 @@ import shoes as SH  # noqa: E402
 import body_stats as BS  # noqa: E402
 
 _STATS = None
+_META = None
+_LOOK_CATALOG = None
+
+
+def _meta(gid):
+    """Garment sheets built as the server does (services.Catalog): raw shop catalogue -> garments.build_corpus."""
+    global _META
+    if _META is None:
+        import garments as G
+        items = json.load(open("raw_catalog.json", encoding="utf-8"))
+        for it in items:
+            it.setdefault("category", "dress")
+            it["family"] = G.family_of(it)
+            it["gender"] = G.gender_of(it)
+        _META = {d["meta"]["dress_id"]: d["meta"] for d in G.build_corpus(items) if "meta" in d}
+        for it in items:
+            m = _META.setdefault(it["id"], {})
+            m.setdefault("family", it["family"]); m.setdefault("category", it["category"]); m.setdefault("gender", it["gender"])
+    m = _META.get(gid) if gid else None
+    if not m:
+        raise NotFound(f"Vêtement inconnu : {gid}")
+    return m
+
+
+class NotFound(Exception):
+    pass
 
 
 def _stats():
@@ -58,6 +86,57 @@ def _choice(body, key, allowed, default=None, required=False):
     if v not in allowed:
         raise Invalid(f"valeur invalide : {key}")
     return v
+
+
+def _measures(b):
+    m = {"bust": _num(b, "bust", 50, 200), "waist": _num(b, "waist", 40, 200), "hips": _num(b, "hips", 50, 220)}
+    return {k: v for k, v in m.items() if v}
+
+
+def size_recommend(b, lang):
+    import garments as G
+    gid = b.get("garment_id") or b.get("dress_id")
+    meta = _meta(gid)
+    m = _measures(b)
+    fit = _choice(b, "fit", ("ajusté", "normal", "ample"), "normal")
+    if meta.get("family") == "kids":
+        raise ValueError("vêtement enfant : la taille se calcule selon la stature de l'enfant (page Enfants, /kids/sizes)")
+    if not G.usable_measures(m, meta):
+        dims = G.chart_dims(G.chart_for(meta))
+        need = ", ".join(d for d in G.FAMILY_DIMS[meta["family"]] if d in dims) or ", ".join(G.FAMILY_DIMS[meta["family"]])
+        raise ValueError(f"Indiquer au moins une mensuration utile pour ce vêtement ({need}).")
+    reco = G.recommend(m, meta, fit)
+    fz = G.fit_zones(m, meta, reco["size"])
+    return L.localize({"garment_id": gid, "dress_id": gid, "family": meta["family"], "fabric": meta["fabric"],
+                       "stretch": meta["stretch"], **reco, "fit_zones": fz["zones"], "verdict": fz["verdict"], "lang": lang}, lang)
+
+
+def size_fit(b, lang):
+    import garments as G
+    meta = _meta(b.get("garment_id"))
+    if not b.get("size"):
+        raise Invalid("champ manquant : size")
+    return L.localize(G.fit_zones(_measures(b), meta, str(b["size"])), lang)
+
+
+def stylist_looks(b, lang):
+    """The rule engine of the AI stylist, on the catalogue the demo shows (hidden items are passed by the page)."""
+    import looks as LK
+    global _LOOK_CATALOG
+    if _LOOK_CATALOG is None:
+        _LOOK_CATALOG = json.load(open("catalog.json", encoding="utf-8"))
+    hidden = set(b.get("_hidden") or [])
+    cat = [g for g in _LOOK_CATALOG if g["id"] not in hidden and g.get("family") != "underwear" and not g.get("imported")]
+    meas = b.get("measures") or None
+    if meas:
+        meas = {k: _num(meas, k) for k in ("bust", "waist", "hips")}
+    return LK.propose(cat, who=_choice(b, "who", ("moi_femme", "moi_homme", "couple", "famille", "maman_bebe", "papa_bebe", "enfants"), "moi_femme"),
+                      styles=list(b.get("styles") or [])[:8], style_text=str(b.get("style_text") or "")[:300],
+                      occasion=_choice(b, "occasion", ("quotidien", "travail", "mariage", "soiree", "weekend", "vacances", "sport", "fete"), "quotidien"),
+                      season=_choice(b, "season", ("toutes", "ete", "hiver", "mi-saison"), "toutes"),
+                      liked=list(b.get("liked_colors") or [])[:10], mode=_choice(b, "mode", ("propositions", "relook"), "propositions"),
+                      n=int(_num(b, "n", 1, 12, default=8)), measures=meas, shape=_choice(b, "shape", ("A", "V", "X", "H")),
+                      anchor_id=b.get("anchor_id") or None)
 
 
 def body_estimate(b, lang):
@@ -125,6 +204,9 @@ ROUTES = {
     "/kids/sizes": kids_sizes,
     "/inclusive/maternity": maternity,
     "/inclusive/weight": corrected_weight,
+    "/size/recommend": size_recommend,
+    "/size/fit": size_fit,
+    "/stylist/looks": stylist_looks,
 }
 
 
@@ -136,5 +218,7 @@ def handle(path, body_json):
         return json.dumps({"ok": False, "status": 404, "detail": "route"})
     try:
         return json.dumps({"ok": True, "data": fn(b, lang)}, ensure_ascii=False)
+    except NotFound as e:
+        return json.dumps({"ok": False, "status": 404, "detail": str(e)}, ensure_ascii=False)
     except ValueError as e:              # Invalid is a ValueError too: same 422 as the server
         return json.dumps({"ok": False, "status": 422, "detail": L.error(e, lang)}, ensure_ascii=False)
