@@ -1,0 +1,23 @@
+{
+ "render|m1d|dress_08|turn": {
+  "file": "videos/render_m1d_dress_08_turn.mp4",
+  "seconds": 428.5,
+  "size": "512x768",
+  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+  "bytes": 640262
+ },
+ "render|m1d|dress_11|turn": {
+  "file": "videos/render_m1d_dress_11_turn.mp4",
+  "seconds": 430.2,
+  "size": "512x768",
+  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+  "bytes": 332634
+ },
+ "outfit|m4|blazer_h01|pants_h03|sway": {
+  "file": "videos/outfit_m4_blazer_h01_pants_h03_sway.mp4",
+  "seconds": 428.6,
+  "size": "512x768",
+  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+  "bytes": 234554
+ }
+}
