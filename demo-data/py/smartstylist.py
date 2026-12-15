@@ -58,6 +58,51 @@ def detect_fabric(caption):
     return None
 
 
+
+# Fabrics that are close enough for the fabric guide to stay relevant (denim is a cotton, cashmere a wool…).
+FABRIC_ALIASES = {'denim': ['coton'], 'coton bio': ['coton'], 'cachemire': ['cachemire', 'laine'],
+                  'maille': ['crochet', 'maille_bandage'], 'polyester (maille)': ['polyester', 'maille_bandage'],
+                  'taffetas': ['satin', 'soie'], 'polaire': ['polyester']}
+FABRIC_NAMES = {  # extra names (EN / HE) used to see which fabric a question is about
+    'coton': ['cotton', 'כותנה'], 'lin': ['linen', 'פשתן'], 'laine': ['wool', 'צמר'], 'cachemire': ['cashmere', 'קשמיר'],
+    'soie': ['silk', 'משי'], 'satin': ['satin', 'סאטן'], 'mousseline': ['chiffon', 'mousseline', 'שיפון'],
+    'velours': ['velvet', 'velours', 'קטיפה'], 'paillettes': ['sequin', 'paillette', 'פאייטים'],
+    'maille_bandage': ['jersey', 'bandage', "ג'רסי"], 'crochet': ['crochet', 'knit', 'tricot', 'maille', 'סריג'],
+    'dentelle': ['lace', 'dentelle', 'תחרה'], 'viscose': ['viscose', 'ויסקוזה'], 'polyester': ['polyester', 'פוליאסטר'],
+}
+
+
+def _name_pattern(name):
+    """Whole-word match; Hebrew words may carry one or two prefix letters (ו ה ב ל מ ש כ)."""
+    pre = '[והבלמשכ]{0,2}' if re.search('[\u0590-\u05ff]', name) else ''
+    return r'(?<!\w)' + pre + re.escape(name) + r'(?!\w)'
+
+
+def allowed_fabric_sections(fabric, question=''):
+    """Titles of the fabric-guide sections that are about this garment's fabric or a fabric named in the question.
+    The garment sheet already carries its own fabric facts: the other fabrics only add off-topic advice
+    (velvet care for a puffer jacket…)."""
+    keys = set()
+    f = (fabric or '').strip().lower()
+    if f in FABRICS:
+        keys.add(f)
+    keys.update(FABRIC_ALIASES.get(f, []))
+    q = ' ' + norm(question) + ' '
+    for key, fab in FABRICS.items():
+        names = fab['keywords'] + FABRIC_NAMES.get(key, []) + [fab['title']]
+        if any(n.strip() and re.search(_name_pattern(norm(n).strip()), q) for n in names):
+            keys.add(key)
+    return {FABRICS[k]['title'] for k in keys if k in FABRICS}
+
+
+FABRIC_TITLES = {f['title'] for f in FABRICS.values()}
+
+
+def off_topic_fabric(chunk, allowed):
+    """A fabric-guide section about one fabric that is not in `allowed` (the guide's general part is kept)."""
+    sec = chunk.get('section')
+    return chunk.get('doc_id') == 'guide-tissus' and sec in FABRIC_TITLES and sec not in allowed
+
 def parse_attributes(caption):
     c = norm(caption)
     out = {}
@@ -190,7 +235,7 @@ class Retriever:
         res = self.collection.query(query_embeddings=[self.embed_fn([query])[0]], n_results=n)
         return [self.idx[i] for i in res['ids'][0]]
 
-    def search(self, query, k=5, mode='hybrid', rerank=False, dress_id=None, pool=20):
+    def search(self, query, k=5, mode='hybrid', rerank=False, dress_id=None, pool=20, fabric_sections=None):
         t0 = time.perf_counter()
         if mode != 'dense':
             sc = self.bm25.scores(query)
@@ -206,6 +251,8 @@ class Retriever:
         if rerank and self.reranker is not None:
             sc = self.reranker.predict([(query, self.chunks[i]['text']) for i in cand])
             cand = [i for _, i in sorted(zip(sc, cand), key=lambda x: -x[0])]
+        if fabric_sections is not None:   # about one garment: keep the fabric guide to its own fabric
+            cand = [i for i in cand if not off_topic_fabric(self.chunks[i], fabric_sections)]
         top = cand[:k]
         if dress_id:   # the product the user is looking at is always given to the LLM (its 2 most relevant chunks)
             q_sc = self.bm25.scores(query)
@@ -312,11 +359,50 @@ FR_HINT = re.compile(r"\b(le|la|les|des|est|pour|avec|une|du|pas|vous|tu|sont|da
 def wrong_language(answer, lang):
     """True when an answer asked in English / Hebrew came back in French (the sources are French)."""
     if lang == 'he':
-        return len(re.findall(r"[\u0590-\u05FF]", answer)) < 0.3 * max(1, len(re.findall(r"[A-Za-zÀ-ÿ\u0590-\u05FF]", answer)))
+        return (len(re.findall(r"[\u0590-\u05FF]", answer)) < 0.3 * max(1, len(re.findall(r"[A-Za-zÀ-ÿ\u0590-\u05FF]", answer)))
+                or len(latin_words(answer)) >= 2)
     if lang == 'en':
         w = re.findall(r"[A-Za-zÀ-ÿ']+", answer)
         return len(FR_HINT.findall(answer)) > max(2, 0.06 * len(w))
     return False
+
+
+
+LATIN_OK = {'cm', 'kg', 'xs', 'xl', 'xxl', 'smartmirror', 'smartstylist', 'ok'}
+
+
+def latin_words(answer):
+    """French / English words left in a Hebrew answer (codes such as dress_01 and sizes are allowed)."""
+    text = re.sub(r"\[\d+(?:\s*,\s*\d+)*\]|\b[a-z]+_[a-z0-9_]+\b", ' ', answer)
+    return [w for w in re.findall(r"[A-Za-zÀ-ÿ]{3,}", text) if w.lower() not in LATIN_OK]
+
+
+_SENT = re.compile(r'(?<=[.!?:;])\s+')
+_CITE = re.compile(r'\s*\[(\d+(?:\s*,\s*\d+)*)\]')
+_LEAD = re.compile(r'^(\s*(?:[-*•]|\d+[.)])\s+)')
+
+
+def translate_cited(answer, translate_fn):
+    """Translate an answer sentence by sentence, keeping list markers and the [n] citations (put back at the end
+    of their sentence) so the sources stay checkable. translate_fn(list of str) -> list of str."""
+    pieces = []                                   # (line index, lead, text without citations, citations)
+    lines = answer.split('\n')
+    for li, line in enumerate(lines):
+        lead = _LEAD.match(line)
+        lead = lead.group(1) if lead else ''
+        for sent in _SENT.split(line[len(lead):]):
+            cites = ''.join(f' [{c}]' for c in _CITE.findall(sent))
+            text = _CITE.sub('', sent).strip()
+            if text:
+                pieces.append((li, lead, text, cites))
+                lead = ''
+    out = translate_fn([p[2] for p in pieces]) if pieces else []
+    new = [[] for _ in lines]
+    for (li, lead, _, cites), tr in zip(pieces, out):
+        tr = tr.strip()
+        end = tr[-1] if tr and tr[-1] in '.!?:;' else ''
+        new[li].append(lead + (tr[:-1] if end else tr) + cites + end)
+    return '\n'.join(' '.join(x) for x in new).strip()
 
 
 def build_messages(question, chunks, size_text=None, lang=None):
@@ -339,14 +425,19 @@ ABSTAIN = re.compile(r"ne dispose pas|n'ai pas|pas d'information|ne trouve pas|p
 
 
 class SmartStylist:
-    def __init__(self, retriever, generate_fn, products_meta, k=4, mode='hybrid', rerank=True):
+    def __init__(self, retriever, generate_fn, products_meta, k=4, mode='hybrid', rerank=True, translate_he=None):
         self.r, self.gen, self.meta = retriever, generate_fn, products_meta
         self.k, self.mode, self.rerank = k, mode, rerank
+        # Hebrew: the small LLM mixes French words into Hebrew; with a translation model it answers in English
+        # and the answer is translated sentence by sentence (citations kept).
+        self.translate_he = translate_he
 
     def ask(self, question, dress_id=None, measures=None, fit='normal', lang=None, chunks=None):
         t0 = time.perf_counter()
         if chunks is None:
-            chunks, t_ret = self.r.search(question, k=self.k, mode=self.mode, rerank=self.rerank, dress_id=dress_id)
+            fab = allowed_fabric_sections(self.meta.get(dress_id, {}).get('fabric'), question) if dress_id else None
+            chunks, t_ret = self.r.search(question, k=self.k, mode=self.mode, rerank=self.rerank, dress_id=dress_id,
+                                          fabric_sections=fab)
         else:
             t_ret = 0.0
         size_text, reco = None, None
@@ -354,13 +445,17 @@ class SmartStylist:
             m = self.meta.get(dress_id, {}) if dress_id else {}
             reco = recommend_size(measures, m.get('stretch'), m.get('silhouette'), fit)
             size_text = size_block(reco)
-        msgs = build_messages(question, chunks, size_text, lang)
+        via_en = lang == 'he' and self.translate_he is not None
+        msgs = build_messages(question, chunks, size_text, 'en' if via_en else lang)
         t1 = time.perf_counter()
         answer = self.gen(msgs)
-        if lang in ('en', 'he') and wrong_language(answer, lang):     # second chance: rewrite in the asked language
-            tgt = 'English' if lang == 'en' else 'Hebrew'
+        target = 'en' if via_en else lang
+        if target in ('en', 'he') and wrong_language(answer, target):     # second chance: rewrite in the asked language
+            tgt = 'English' if target == 'en' else 'Hebrew'
             answer = self.gen(msgs + [{'role': 'assistant', 'content': answer},
                                       {'role': 'user', 'content': f"Rewrite this answer entirely in {tgt}. Keep the [n] citations."}])
+        if via_en:
+            answer = translate_cited(answer, self.translate_he)
         t_gen = (time.perf_counter() - t1) * 1000
         n_src = len(chunks) + (1 if size_text else 0)
         cites = cited_numbers(answer)
