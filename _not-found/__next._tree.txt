@@ -1,4 +1,4 @@
 :HL["/smartmirror-ai-demo/_next/static/chunks/33lricfoce03u.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"gCnpZfy_91ZNOnV0Dukfo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6076v4sUAMSKBDQ2nFm9D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
