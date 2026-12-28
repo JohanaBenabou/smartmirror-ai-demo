@@ -23,8 +23,9 @@ This repository holds only the **compiled static site** of the demo (no source c
 - **Accessories** (bag, necklace, scarf, glasses, cap) were placed on the demo models by the server's own code.
 - **Tested on everyone** (page *For everyone*): the realistic try-on run on 16 more fictional people — very loose
   clothes, an abaya, wheelchair users, a leg prosthesis, a shorter arm, pregnancy, mirror and front-camera selfies with
-  the phone in hand, a cane, crutches, a seated person. 45 renders out of 48; the 3 others are refused on purpose (a
-  top or a bottom alone does not replace a dress or a long one-piece garment). Real results, not retouched.
+  the phone in hand, a cane, crutches, a seated person. 48 renders out of 48: on a dress or an abaya, a top alone
+  replaces only the dress's upper part and a bottom alone only its lower part. Click a render to compare it with the
+  photo (before / after bar), or press *Store mode* for a full-screen loop. Real results, not retouched.
 - Trying clothes on your own photo, free questions to the assistant, accounts and shop imports need the full version
   with its GPU server.
 
